@@ -4,7 +4,7 @@
 
   b {
     font-weight: $fontWeightBold;
-    color: $emphasisForeground;
+    color: $accentForeground;
   }
 </style>
 

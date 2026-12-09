@@ -54,7 +54,7 @@
     background-color: $darkerBackground;
     margin: 0;
     padding: 0;
-    font-family: 'Karla', serif;
+    font-family: 'Atkinson Hyperlegible Next', sans-serif;
     font-size: $fontSize;
     font-weight: $fontWeight;
     color: $primaryForeground;
@@ -105,8 +105,8 @@
 <Navbar>
   <svelte:fragment slot="primary">
     <Link href="/">Home</Link>
-    <Link href="/blog">Tech Blog</Link>
-    <Link href="/projects">Projects</Link>
+    <Link href="/blog">Blog</Link>
+    <!--<Link href="/projects">Projects</Link>-->
   </svelte:fragment>
   <svelte:fragment slot="secondary">
     {#if $page.url.pathname != "/search"}

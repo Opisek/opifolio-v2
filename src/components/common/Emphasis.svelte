@@ -4,7 +4,7 @@
 
   em {
     font-style: italic;
-    color: $emphasisForeground;
+    color: $accentForeground;
     //font-weight: $fontWeightEmphasis;
     letter-spacing: $fontSpacingEmphasis;
   }

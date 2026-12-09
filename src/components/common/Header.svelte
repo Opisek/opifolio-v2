@@ -2,6 +2,7 @@
   export let level: number;
   export let id: string = "";
   export let nomargin: boolean = false;
+  export let accent: boolean = false;
 </script>
 
 <style lang="scss">
@@ -19,6 +20,10 @@
     @media screen and (max-width: $screenNarrow) {
       scroll-margin-top: calc($navbarHeightSmall / 1em * $fontSize);
     }
+  }
+
+  .accent {
+    color: $accentForeground;
   }
 
   h1:first-child, h2:first-child, h3:first-child, h4:first-child, h5:first-child, h6:first-child,
@@ -45,7 +50,7 @@
   }
 </style>
 
-<svelte:element this={"h"+level.toString()} id={id || null} class:nomargin={nomargin}>
+<svelte:element this={"h"+level.toString()} id={id || null} class:nomargin={nomargin} class:accent>
   <slot>
   </slot>
 </svelte:element>

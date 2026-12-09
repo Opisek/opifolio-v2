@@ -14,7 +14,7 @@
     width: fit-content;
     border-radius: $borderRadiusSmall;
     white-space: pre;
-    font-family: "DM Mono", monospace;
+    font-family: "Atkinson Hyperlegible Mono", monospace;
     font-size: $fontSizeCode;
 
     @media screen and (max-width: $screenNarrow) {

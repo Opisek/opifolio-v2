@@ -2,6 +2,7 @@
   --primaryBackground: hsl(220, 10%, 12%); 
   --primaryForeground: hsl(220, 10%, 80%);
   --emphasisForeground: hsl(0, 0%, 100%);
+  --accentForeground: hsl(29, 100%, 50%);
   --secondaryBackground: hsl(220, 10%, 22%); 
   --darkerBackground: hsl(220, 15%, 10%);
   --evenDarkerBackground: var(--darkerBackground);

@@ -7,6 +7,6 @@
   export let depth: number;
 </script>
 
-<Header level={depth + 1} id={formatHeadingId(text)}>
+<Header level={depth + 1} id={formatHeadingId(text)} accent>
   <slot/>
 </Header>

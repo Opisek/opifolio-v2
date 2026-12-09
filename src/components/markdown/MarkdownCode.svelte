@@ -50,7 +50,7 @@
   
   code {
     white-space: pre;
-    font-family: "DM Mono", monospace;
+    font-family: "Atkinson Hyperlegible Mono", monospace;
     font-size: $fontSizeCode;
     width: 100%;
     display: block;
